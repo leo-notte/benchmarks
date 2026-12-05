@@ -163,8 +163,8 @@ importers:
         specifier: ^0.3.33
         version: 0.3.33(bufferutil@4.2.0)(utf-8-validate@6.0.6)
       '@computesdk/novita':
-        specifier: ^0.0.26
-        version: 0.0.26
+        specifier: ^0.0.30
+        version: 0.0.30
       '@computesdk/opencomputer':
         specifier: ^1.0.31
         version: 1.0.31
@@ -238,8 +238,8 @@ importers:
         specifier: ^2.4.0
         version: 2.4.0(@opentelemetry/api@1.10.0)(bufferutil@4.2.0)(utf-8-validate@6.0.6)
       '@electric-sql/pglite':
-        specifier: ^0.5.17
-        version: 0.5.17
+        specifier: ^0.6.1
+        version: 0.6.1
       '@google-cloud/storage':
         specifier: ^9.0.0
         version: 9.0.0
@@ -256,8 +256,8 @@ importers:
         specifier: ^0.5.0
         version: 0.5.0
       '@superserve/sdk':
-        specifier: ^0.13.0
-        version: 0.13.0
+        specifier: ^0.14.1
+        version: 0.14.1
       '@tenkicloud/sandbox':
         specifier: ^1.7.0
         version: 1.7.0(bufferutil@4.2.0)(utf-8-validate@6.0.6)
@@ -268,8 +268,8 @@ importers:
         specifier: ^2.9.0
         version: 2.9.0
       '@vercel/sandbox':
-        specifier: ^4.1.0
-        version: 4.1.0
+        specifier: ^5.2.0
+        version: 5.2.0
       computesdk:
         specifier: ^4.1.25
         version: 4.1.25
@@ -289,11 +289,11 @@ importers:
         specifier: ^0.1.55
         version: 0.1.55(@opentelemetry/api@1.10.0)
       microsandbox:
-        specifier: ^0.7.16
-        version: 0.7.16
+        specifier: ^0.8.4
+        version: 0.8.4
       modal:
-        specifier: ^0.11.2
-        version: 0.11.2
+        specifier: ^0.12.0
+        version: 0.12.0
       novita-sandbox:
         specifier: ^2.1.5
         version: 2.1.5
@@ -969,8 +969,8 @@ packages:
   '@computesdk/notte@0.3.33':
     resolution: {integrity: sha512-v86fTQTEdMV5FWqOIiCzO6gX5eyClSEIEwe2sXgyv1Oe3aJvS3jjk1eN1HyvrYYrgyZl4blZsUKLMDYNmmnzaw==}
 
-  '@computesdk/novita@0.0.26':
-    resolution: {integrity: sha512-9kcP7PBcK/iWIQY19K/5pIYcHLuNu+t6geszvZu6G41X8fsiedyVGMK8LNVKTzUCCiSSFYpNFbNtN9Z9VMEUqA==}
+  '@computesdk/novita@0.0.30':
+    resolution: {integrity: sha512-6pQenogN/fiWWLiTbwwUnhmmnJ8bdLwuyS9ucCFn8Yvp57zlFc8jj6i/QKySQz8WxNOKw6lF69m+qjcROpO0Jw==}
     engines: {node: '>=20'}
 
   '@computesdk/opencomputer@1.0.31':
@@ -995,6 +995,9 @@ packages:
 
   '@computesdk/provider@2.1.33':
     resolution: {integrity: sha512-PcFK4twckR3RQjB5NlopLlVfPfTwaybFReaxv4DDGxZjNh97+XoOwMqDIZFm4j5qh0ovQzuSRu82afhSlpJU0A==}
+
+  '@computesdk/provider@2.1.35':
+    resolution: {integrity: sha512-XUVX3Y2xrh4eVnfcls/+PD4iSs5saeYv4KEEDA+peIUnbmVLbwruSJ5KlWMITaNMnrMCO0dkqBRc61OX50c6FQ==}
 
   '@computesdk/quilt@1.0.29':
     resolution: {integrity: sha512-yFyhHpISLGVeBDkavyaqUON/rhbtf6wCrQAHQJAbpdh3zvEeBbLtAAtiRlw813LpFGXDFOJNbVvqJlLHi7rsoQ==}
@@ -1123,8 +1126,8 @@ packages:
     resolution: {integrity: sha512-05xv2gW5JRlHe/AJK6bpO7ux/+1CQDKT27icQWeH1caqq7YySfQ7NwuN4WHRe5rM2jCJH79fML0JWXTkbn4d6A==}
     engines: {node: '>=22'}
 
-  '@electric-sql/pglite@0.5.17':
-    resolution: {integrity: sha512-8SvKjiUjaU+0O0dbxjOfN+jXz14TEqDWbwDkYOW1aQ11y/ph2JvFVI27ABBo5nfw+ZfSqy4hKCNlbnbB1TDE+g==}
+  '@electric-sql/pglite@0.6.1':
+    resolution: {integrity: sha512-vdKk6mgzw8uqouCyPa20eNhPafF1OI5LXTvdWBj2plJhDHT2j5ohDdVdZUClJrWwU5MZZB018z68qZec/JmjRw==}
 
   '@esbuild/aix-ppc64@0.21.5':
     resolution: {integrity: sha512-1SDgH6ZSPTlggy1yI6+Dbkiz8xzpHJEVAlF/AM1tHPLsf5STom9rwtjE4hKAF20FfXXNTFqEYXyJNWh1GiZedQ==}
@@ -1805,8 +1808,15 @@ packages:
   '@manypkg/get-packages@1.1.3':
     resolution: {integrity: sha512-fo+QhuU3qE/2TQMQmbVMqaQ6EWbMhi4ABWP+O4AM1NqPBuy0OrApV5LO6BrrgnhtAHS2NH6RrVk9OL181tTi8A==}
 
+  '@microsandbox/core@0.8.4':
+    resolution: {integrity: sha512-xyj/l+i3JlJfiX5bDqmuXtu0AJErJqCgO7uWeWcQI8imsBwsY4SBMW2UiXHSzFZN7Ba36FeHqFFfmmcEe70g+w==}
+    engines: {node: '>= 22'}
+
   '@microsandbox/types@0.7.16':
     resolution: {integrity: sha512-T6u/KpX6NJ558uMykhZpM++4XxaUg/zT/5X7dFBp0EZmlygGOIENajQxvls/60nCoWcrs2jce7W7OvKWVB1qnw==}
+
+  '@microsandbox/types@0.8.4':
+    resolution: {integrity: sha512-epTVOr+ncMeQjk3nvwZZ6G5BOJLLWY3a0PcRIaYt6dhD0ElR5T0jUtGUuR9oMeamRzlyxpjTq2qG6owXvJRIVA==}
 
   '@miosa/sdk@3.9.0':
     resolution: {integrity: sha512-2SsmpWCCR9mOXeml/7l6K4icLtnvckRa3tYwaoJ0OXXC2lBqnbMYXaGkRUPfA9cDK6VfTCjld8YML16h/ZqSMQ==}
@@ -2590,8 +2600,21 @@ packages:
     cpu: [arm64]
     os: [darwin]
 
+  '@superradcompany/microsandbox-darwin-arm64@0.8.4':
+    resolution: {integrity: sha512-2fIhIyfgK/x5YEYnXKk7TCrpDAxsBczLFS0x5wAH5ah973AwD4YR/X9iT+PwJ9ehLZP7bX4VdIw3wXAvkI6f3w==}
+    engines: {node: '>= 22'}
+    cpu: [arm64]
+    os: [darwin]
+
   '@superradcompany/microsandbox-linux-arm64-gnu@0.7.16':
     resolution: {integrity: sha512-Qg1jA61ymatA1svOpyjdk6svN7dTnAzfO6yWBuLn81u30IJ4hLlTtSwexTyZdwa1IHzL4U2H/314h+Z1sCFo/A==}
+    engines: {node: '>= 22'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@superradcompany/microsandbox-linux-arm64-gnu@0.8.4':
+    resolution: {integrity: sha512-IJete7iRvFIT3B4k3dwh74YAbwOC32rbTbl5C531nFooAm9n7kT9vd+IzdiCbDtjt+07rn57QxAq+84rAmdiyQ==}
     engines: {node: '>= 22'}
     cpu: [arm64]
     os: [linux]
@@ -2604,8 +2627,21 @@ packages:
     os: [linux]
     libc: [glibc]
 
+  '@superradcompany/microsandbox-linux-x64-gnu@0.8.4':
+    resolution: {integrity: sha512-tscvcKV7eAklJ3AVE4Kw19Fj84NEaSud6j+LcJ4xXTXAIG5y8YuM+cMM6vz7IYPxUO1AspUniJvN4Yk4eM2Htg==}
+    engines: {node: '>= 22'}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
   '@superradcompany/microsandbox-win32-arm64-msvc@0.7.16':
     resolution: {integrity: sha512-LmRB1go0Ra6kq0FAYU4aFT1t2kcGG9JhEQl1S9NvcpRxeC/JhR8B/ObSci5ssZKZRTfYw+B8MA9ya86e8Uw4Ew==}
+    engines: {node: '>= 22'}
+    cpu: [arm64]
+    os: [win32]
+
+  '@superradcompany/microsandbox-win32-arm64-msvc@0.8.4':
+    resolution: {integrity: sha512-wtfXxMOLSVdUrpLlJfo8Tc+sSZyvXGzz4l3H+7gSmkhsLZinkQ/NiBtcXJwOL/VSHxRAMtBKpkp9Lk9TJ+tPPQ==}
     engines: {node: '>= 22'}
     cpu: [arm64]
     os: [win32]
@@ -2616,8 +2652,17 @@ packages:
     cpu: [x64]
     os: [win32]
 
+  '@superradcompany/microsandbox-win32-x64-msvc@0.8.4':
+    resolution: {integrity: sha512-7oKTcHtCGmUDvoyB08Ve99Z9xe0KZBFx2iVaXxMMb2Bi+WQdQBwOzg7NiDJpKj7GPtL83gImGPHgT1ugI5nRew==}
+    engines: {node: '>= 22'}
+    cpu: [x64]
+    os: [win32]
+
   '@superserve/sdk@0.13.0':
     resolution: {integrity: sha512-6yiLyK64py5hhLOscg5JPvnQDdpPTwqCQTGokqihBcKOyTaeZ/MP2G43GHhps2Bx1z4pY+epoaWuTQQf52QNYQ==}
+
+  '@superserve/sdk@0.14.1':
+    resolution: {integrity: sha512-/J3UjB9iC1LWAHBy/BgYze+dr1wowBbi6BIDKl/wY8mwXBxqbZY2U09rZ0c+t1bnzKURd+jfnom9DwAq4Ao1Wg==}
 
   '@tangle-network/agent-core@1.0.4':
     resolution: {integrity: sha512-rdZFr2b19oc0FMqqqNPnU3AIT2d5g9qtN1rYmmg85WxzmjBrTRT4G9zursoijwwsoQ3UJXhAPa7JBuhQ/DFFrw==}
@@ -2790,6 +2835,10 @@ packages:
     resolution: {integrity: sha512-g9XerViJ/paZujufXYcu5XYI2vU2rtB4sgdpjUHde5RnOkdmpu0ngH46LCFGHoPXO/C+qDPSczIHIRN+8Q2YKQ==}
     engines: {node: '>= 18'}
 
+  '@vercel/cli-exec@1.1.0':
+    resolution: {integrity: sha512-g7i9LUiBddzrXTi26DzMMbqcFGsKT++2f4ju+JjCVdpMFzVQz/K2eoossmvq0Ca7KryE4hpHcSAE2vY8fWct5Q==}
+    engines: {node: '>= 18'}
+
   '@vercel/detect-agent@1.2.5':
     resolution: {integrity: sha512-0krENrjuitlW8s6TJu0MlqCevyCU7K7JK63jZAf7xZ6n17tx+vUEwzHT3sTxawtwZxaW21hu+oFUpoOrm49FsQ==}
     engines: {node: '>=14'}
@@ -2800,6 +2849,10 @@ packages:
 
   '@vercel/drives@1.0.0':
     resolution: {integrity: sha512-5d/Gqvz5BRtN+klLJ3vMeHHbCFZvJx7pkNaRlyIny5WcA/YEH/TzQTmtXyuQ/1tX2kXDWrr3zKoDbHtaOZtCpA==}
+    engines: {node: '>=22.19.0'}
+
+  '@vercel/drives@1.2.1':
+    resolution: {integrity: sha512-BM1276IQ33gXh+W9JZjEKSh/4NxKYZS1Y3KttQqGbcLiQKlFqDXeQ6OpipkTujoIExYH4vHSvYXQRRcwpii72g==}
     engines: {node: '>=22.19.0'}
 
   '@vercel/oidc@3.8.10':
@@ -2814,8 +2867,16 @@ packages:
     resolution: {integrity: sha512-LBNEPlKHv3ZAhOX2Dcj1hrxdmqYrdzxukGltouKbyjU8IeJvAFSuOHn5X0ZWg0qG2huANcgrHAb03giWeUyubQ==}
     engines: {node: '>= 20'}
 
+  '@vercel/oidc@5.0.1':
+    resolution: {integrity: sha512-AaJchX1vXUOJy8WsBFRqJ0nANcCzyPebYE5tu4Ld6WC0O4/bMQM9C5EmZrI0lrFXdcGcy2QyVmTma8GcncmTTw==}
+    engines: {node: '>= 20'}
+
   '@vercel/sandbox@4.1.0':
     resolution: {integrity: sha512-i18DyS69fyHxKKhaxPtDSYqF89+kCjm4InHwhLf6mF/2za+dq1y31ggIrOyOIznhYAKNcke9D6myaFqcYehBDQ==}
+    engines: {node: '>=22.19.0'}
+
+  '@vercel/sandbox@5.2.0':
+    resolution: {integrity: sha512-yiDV7S0/C4YxaeZQqsaneG7CEc82Ib5IxKb583b5Y795Nx+T1tRxrH4QEyMTxpqGmXNDHOgWO5QHRoEcTORO7g==}
     engines: {node: '>=22.19.0'}
 
   '@vitest/coverage-v8@1.6.1':
@@ -3343,6 +3404,9 @@ packages:
   computesdk@4.1.27:
     resolution: {integrity: sha512-wF1Jp4b02wqPg47raRrRrUqNr/eAwHWc1bRWQPhmyFDIaiZVvQPE/+wK+x2UL4SvtlKAqwrKgwWoegJQWp2xjQ==}
 
+  computesdk@4.1.29:
+    resolution: {integrity: sha512-2bHGq6RvCs0MAeHY0x9pNtbQ8tNAx1l2GMFaBhxLXqrxWqpkARCvqJUVfLLJMfhp+oUIVCAx+W/GkO8DzMHUYw==}
+
   concat-map@0.0.1:
     resolution: {integrity: sha512-/Srv4dswyQNBfohGpz9o6Yb3Gz3SrUDqBH5rTuhGR7ahtlbYKnVxw2bCFMRljaA7EXHaXZ8wsHdodFvbkhKmqg==}
 
@@ -3405,6 +3469,11 @@ packages:
 
   daemond@0.1.10:
     resolution: {integrity: sha512-nFzBIv3yDCRLg62nnQZLGkmS65ts6U9debem4CmWqa2GErRu7WsFHQ11XddTR/tHBOiYzuOgVjqSAZcFGr3HgA==}
+    engines: {node: '>=22.0.0'}
+    os: [linux, darwin]
+
+  daemond@0.1.11:
+    resolution: {integrity: sha512-e4G5KUi3cKLRU++IOf8bWIMUuXMHWlWDV4rUxemh28AadPOOoR+6ORiKMV5bY6xKu+1yNhnkbHR6s6jGU/5xnA==}
     engines: {node: '>=22.0.0'}
     os: [linux, darwin]
 
@@ -4533,6 +4602,11 @@ packages:
     engines: {node: '>= 22'}
     hasBin: true
 
+  microsandbox@0.8.4:
+    resolution: {integrity: sha512-ZpEooGR5KTZ+JbvtP1mOW91jlTeoHtQYVEyfjAbDCFhKcqB6yJMCmNddB9mr/pvSHkn/gHYA/+ko3rgZyna8gw==}
+    engines: {node: '>= 22'}
+    hasBin: true
+
   mime-db@1.52.0:
     resolution: {integrity: sha512-sPU4uV7dYlvtWJxwwxHD0PuihVNiE7TyAbQ5SWxDCB9mUYvOgroQOwYQQOKPJ8CIbE+1ETVlOoK1UC2nU3gYvg==}
     engines: {node: '>= 0.6'}
@@ -4608,6 +4682,9 @@ packages:
 
   modal@0.11.2:
     resolution: {integrity: sha512-niCPjxpacby5aWDKE5uq0hvYGZJ1md0vRhSxIZYsozSi2Y6ddEdoaXYFjh/zI6cczhIW5uL3m+juhsxaO8yd0Q==}
+
+  modal@0.12.0:
+    resolution: {integrity: sha512-J+7bhCqsBlLEpvTv6HRDTIqLjaRoErLIgjHLMpRyQeXSlqrSYBiCEoKk/KXzl2s7W9bxAI07QXQkYXL4PsQ6OQ==}
 
   modern-tar@0.7.7:
     resolution: {integrity: sha512-t9VmxaqrmANnEOBhpSDI6HD192Ge48k8vmWqQQL7hSFEqHEYwZbbsu49+aKLWZeRvFs3j1pMhXOqqF4kPlvjkQ==}
@@ -4716,6 +4793,10 @@ packages:
 
   novita-sandbox@2.1.5:
     resolution: {integrity: sha512-CMDW+NqbrjoN/db+qr4ZGQ1UlwCMTm3To9ITFTVk/j6/lmivfvm3l6RVWwP24FlDwoX5f/LEWje/v5lusII1qg==}
+    engines: {node: '>=20'}
+
+  novita-sandbox@2.1.6:
+    resolution: {integrity: sha512-qQH2w7glCfUCZDNz3zccxEtgoY/tQfe7VvedBP+vimq8BwLJR8/scJZyPdZHkvhbyJSR2WgNurCRDFcQ2IHsvw==}
     engines: {node: '>=20'}
 
   npm-run-path@4.0.1:
@@ -5752,6 +5833,10 @@ packages:
 
   undici@7.30.2:
     resolution: {integrity: sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA==}
+    engines: {node: '>=20.18.1'}
+
+  undici@7.30.5:
+    resolution: {integrity: sha512-i3Q7zyqV+qOwVSWUtILr0mXTQt0oUevFobbyCKiQ2MZKgYufbel4+RtdTcfvFt89g0kIaLkTzuYsNZNrUNnwHA==}
     engines: {node: '>=20.18.1'}
 
   undici@8.10.0:
@@ -7028,11 +7113,11 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@computesdk/novita@0.0.26':
+  '@computesdk/novita@0.0.30':
     dependencies:
-      '@computesdk/provider': 2.1.31
-      computesdk: 4.1.25
-      novita-sandbox: 2.1.5
+      '@computesdk/provider': 2.1.35
+      computesdk: 4.1.29
+      novita-sandbox: 2.1.6
 
   '@computesdk/opencomputer@1.0.31':
     dependencies:
@@ -7073,6 +7158,12 @@ snapshots:
       '@computesdk/cmd': 0.4.2
       computesdk: 4.1.27
       daemond: 0.1.10
+
+  '@computesdk/provider@2.1.35':
+    dependencies:
+      '@computesdk/cmd': 0.4.2
+      computesdk: 4.1.29
+      daemond: 0.1.11
 
   '@computesdk/quilt@1.0.29':
     dependencies:
@@ -7306,7 +7397,7 @@ snapshots:
 
   '@e2b/dockerfile-utils@0.1.2': {}
 
-  '@electric-sql/pglite@0.5.17': {}
+  '@electric-sql/pglite@0.6.1': {}
 
   '@esbuild/aix-ppc64@0.21.5':
     optional: true
@@ -7819,7 +7910,13 @@ snapshots:
       globby: 11.1.0
       read-yaml-file: 1.1.0
 
+  '@microsandbox/core@0.8.4':
+    dependencies:
+      '@microsandbox/types': 0.8.4
+
   '@microsandbox/types@0.7.16': {}
+
+  '@microsandbox/types@0.8.4': {}
 
   '@miosa/sdk@3.9.0(bufferutil@4.2.0)(utf-8-validate@6.0.6)':
     optionalDependencies:
@@ -8690,19 +8787,36 @@ snapshots:
   '@superradcompany/microsandbox-darwin-arm64@0.7.16':
     optional: true
 
+  '@superradcompany/microsandbox-darwin-arm64@0.8.4':
+    optional: true
+
   '@superradcompany/microsandbox-linux-arm64-gnu@0.7.16':
+    optional: true
+
+  '@superradcompany/microsandbox-linux-arm64-gnu@0.8.4':
     optional: true
 
   '@superradcompany/microsandbox-linux-x64-gnu@0.7.16':
     optional: true
 
+  '@superradcompany/microsandbox-linux-x64-gnu@0.8.4':
+    optional: true
+
   '@superradcompany/microsandbox-win32-arm64-msvc@0.7.16':
+    optional: true
+
+  '@superradcompany/microsandbox-win32-arm64-msvc@0.8.4':
     optional: true
 
   '@superradcompany/microsandbox-win32-x64-msvc@0.7.16':
     optional: true
 
+  '@superradcompany/microsandbox-win32-x64-msvc@0.8.4':
+    optional: true
+
   '@superserve/sdk@0.13.0': {}
+
+  '@superserve/sdk@0.14.1': {}
 
   '@tangle-network/agent-core@1.0.4(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))':
     dependencies:
@@ -8919,6 +9033,10 @@ snapshots:
     dependencies:
       execa: 5.1.1
 
+  '@vercel/cli-exec@1.1.0':
+    dependencies:
+      execa: 5.1.1
+
   '@vercel/detect-agent@1.2.5': {}
 
   '@vercel/detect-agent@1.2.7': {}
@@ -8932,7 +9050,19 @@ snapshots:
       async-retry: 1.3.3
       ms: 2.1.3
       picocolors: 1.1.1
-      undici: 8.12.4
+      undici: 8.14.0
+      zod: 4.6.7
+
+  '@vercel/drives@1.2.1':
+    dependencies:
+      '@vercel/cli-config': 0.4.0
+      '@vercel/detect-agent': 1.2.7
+      '@vercel/oidc': 5.0.1
+      '@workflow/serde': 4.1.0-beta.2
+      async-retry: 1.3.3
+      ms: 2.1.3
+      picocolors: 1.1.1
+      undici: 8.14.0
       zod: 4.6.7
 
   '@vercel/oidc@3.8.10':
@@ -8953,6 +9083,11 @@ snapshots:
       '@vercel/cli-exec': 1.0.1
       jose: 5.10.0
 
+  '@vercel/oidc@5.0.1':
+    dependencies:
+      '@vercel/cli-config': 0.4.0
+      '@vercel/cli-exec': 1.1.0
+
   '@vercel/sandbox@4.1.0':
     dependencies:
       '@vercel/detect-agent': 1.2.5
@@ -8967,6 +9102,26 @@ snapshots:
       picocolors: 1.1.1
       tar-stream: 3.1.7
       undici: 8.12.4
+      xdg-app-paths: 5.1.0
+      zod: 4.6.7
+    transitivePeerDependencies:
+      - bare-abort-controller
+      - react-native-b4a
+
+  '@vercel/sandbox@5.2.0':
+    dependencies:
+      '@vercel/detect-agent': 1.2.7
+      '@vercel/drives': 1.2.1
+      '@vercel/oidc': 4.0.0
+      '@workflow/serde': 4.1.0-beta.2
+      async-retry: 1.3.3
+      jose: 6.2.3
+      jsonlines: 0.1.1
+      lru-cache: 10.4.3
+      ms: 2.1.3
+      picocolors: 1.1.1
+      tar-stream: 3.1.7
+      undici: 8.14.0
       xdg-app-paths: 5.1.0
       zod: 4.6.7
     transitivePeerDependencies:
@@ -9543,6 +9698,13 @@ snapshots:
       '@computesdk/cmd': 0.4.2
       daemond: 0.1.10
 
+  computesdk@4.1.29:
+    dependencies:
+      '@benchsdk/cli': 0.9.5
+      '@computesdk/cmd': 0.4.2
+      daemond: 0.1.11
+      undici: 7.30.5
+
   concat-map@0.0.1: {}
 
   confbox@0.1.8: {}
@@ -9586,6 +9748,8 @@ snapshots:
       which: 2.0.2
 
   daemond@0.1.10: {}
+
+  daemond@0.1.11: {}
 
   data-uri-to-buffer@4.0.1: {}
 
@@ -10849,6 +11013,16 @@ snapshots:
       '@superradcompany/microsandbox-win32-arm64-msvc': 0.7.16
       '@superradcompany/microsandbox-win32-x64-msvc': 0.7.16
 
+  microsandbox@0.8.4:
+    dependencies:
+      '@microsandbox/core': 0.8.4
+    optionalDependencies:
+      '@superradcompany/microsandbox-darwin-arm64': 0.8.4
+      '@superradcompany/microsandbox-linux-arm64-gnu': 0.8.4
+      '@superradcompany/microsandbox-linux-x64-gnu': 0.8.4
+      '@superradcompany/microsandbox-win32-arm64-msvc': 0.8.4
+      '@superradcompany/microsandbox-win32-x64-msvc': 0.8.4
+
   mime-db@1.52.0: {}
 
   mime-db@1.54.0: {}
@@ -10913,6 +11087,16 @@ snapshots:
       ufo: 1.6.4
 
   modal@0.11.2:
+    dependencies:
+      '@grpc/grpc-js': 1.14.7
+      cbor-x: 1.6.9
+      long: 5.3.2
+      nice-grpc: 2.1.18
+      protobufjs: 7.6.6
+      smol-toml: 1.9.1
+      uuid: 11.1.1
+
+  modal@0.12.0:
     dependencies:
       '@grpc/grpc-js': 1.14.7
       cbor-x: 1.6.9
@@ -11015,6 +11199,19 @@ snapshots:
       - utf-8-validate
 
   novita-sandbox@2.1.5:
+    dependencies:
+      '@bufbuild/protobuf': 2.17.0
+      '@connectrpc/connect': 2.0.0-rc.3(@bufbuild/protobuf@2.17.0)
+      '@connectrpc/connect-web': 2.0.0-rc.3(@bufbuild/protobuf@2.17.0)(@connectrpc/connect@2.0.0-rc.3(@bufbuild/protobuf@2.17.0))
+      chalk: 5.6.2
+      compare-versions: 6.1.1
+      dockerfile-ast: 0.7.1
+      glob: 14.0.6
+      openapi-fetch: 0.14.1
+      platform: 1.3.6
+      tar: 7.5.23
+
+  novita-sandbox@2.1.6:
     dependencies:
       '@bufbuild/protobuf': 2.17.0
       '@connectrpc/connect': 2.0.0-rc.3(@bufbuild/protobuf@2.17.0)
@@ -12140,6 +12337,8 @@ snapshots:
   undici@6.29.1: {}
 
   undici@7.30.2: {}
+
+  undici@7.30.5: {}
 
   undici@8.10.0: {}
 
